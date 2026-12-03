@@ -1,0 +1,9 @@
+original:
+real	0m9.934s
+user	0m9.786s
+sys	0m0.028s
+
+optimized:
+real	0m4.807s
+user	0m4.739s
+sys	0m0.008s
